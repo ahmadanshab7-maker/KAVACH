@@ -211,13 +211,17 @@ http://localhost:5173
 Screenshots can be added here for hackathon submission:
 
 - Dashboard
+- <img width="2181" height="956" alt="image" src="https://github.com/user-attachments/assets/759a2c81-3cd7-4081-8705-bd11aa72cfd8" />
+
 - Telemetry submission
+- <img width="2174" height="1117" alt="image" src="https://github.com/user-attachments/assets/316a0e60-d649-4612-97b0-30b91b8d4b3e" />
+
 - Trust Engine
+- <img width="2175" height="1115" alt="image" src="https://github.com/user-attachments/assets/8a5f069c-3aef-4c59-9ed4-d9ae8c1ecd8b" />
+
 - Evidence generation
+- <img width="2179" height="1233" alt="image" src="https://github.com/user-attachments/assets/793c1dcf-3062-4207-95e6-7d2e825c8c2a" />
 
-## AI-Assisted Development Note
-
-This MVP was developed with AI-assisted coding support. Architecture decisions, implementation boundaries, and final review remain the responsibility of the project maintainer.
 
 ## Future Roadmap
 
