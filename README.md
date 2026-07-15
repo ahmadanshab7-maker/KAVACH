@@ -1,10 +1,19 @@
 # KAVACH
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 Cybersecurity hackathon MVP for telemetry-driven trust scoring, explainability, evidence generation, and SOC visibility.
 
 ## Overview
 
 KAVACH is a full-stack prototype for monitoring privileged user activity. It stores telemetry events, builds user baselines, evaluates deviations, calculates trust scores, explains decisions, records SOC feedback, generates cryptographic evidence, and exposes a dashboard for analyst review.
+
+## Hackathon Context
+
+KAVACH was built as a hackathon MVP focused on practical security operations workflows. The project demonstrates how telemetry, statistical baselines, trust scoring, explainability, analyst feedback, and evidence hashing can work together in a lightweight SOC-ready prototype.
 
 ## Problem Statement
 
@@ -30,7 +39,7 @@ KAVACH provides a FastAPI backend and React frontend for submitting telemetry, a
 
 ## Technology Stack
 
-**Backend**
+### Backend
 
 - Python 3.12
 - FastAPI
@@ -38,7 +47,7 @@ KAVACH provides a FastAPI backend and React frontend for submitting telemetry, a
 - SQLite
 - Pydantic
 
-**Frontend**
+### Frontend
 
 - React
 - Vite
@@ -51,48 +60,79 @@ KAVACH provides a FastAPI backend and React frontend for submitting telemetry, a
 
 ```text
 KAVACH
-├── backend
-│   ├── FastAPI routers
-│   ├── SQLAlchemy models
-│   ├── Pydantic schemas
-│   ├── service-layer business logic
-│   └── SQLite database
-└── frontend
-    ├── React pages
-    ├── reusable layout components
-    ├── Axios API client
-    └── Tailwind SOC theme
+|-- backend
+|   |-- FastAPI routers
+|   |-- SQLAlchemy models
+|   |-- Pydantic schemas
+|   |-- service-layer business logic
+|   `-- SQLite database
+`-- frontend
+    |-- React pages
+    |-- reusable layout components
+    |-- Axios API client
+    `-- Tailwind SOC theme
+```
+
+## Project Structure
+
+```text
+.
+|-- backend/
+|   |-- app/
+|   |   |-- main.py
+|   |   |-- database.py
+|   |   |-- models/
+|   |   |-- routers/
+|   |   |-- schemas/
+|   |   |-- services/
+|   |   `-- utils/
+|   |-- requirements.txt
+|   `-- README.md
+|-- frontend/
+|   |-- src/
+|   |   |-- api/
+|   |   |-- components/
+|   |   |-- pages/
+|   |   `-- styles/
+|   |-- package.json
+|   |-- tailwind.config.js
+|   |-- tsconfig.json
+|   `-- vite.config.ts
+|-- README.md
+|-- CONTRIBUTING.md
+|-- CODE_OF_CONDUCT.md
+`-- LICENSE
 ```
 
 ## Backend Structure
 
 ```text
 backend/
-├── app/
-│   ├── main.py
-│   ├── database.py
-│   ├── models/
-│   ├── routers/
-│   ├── schemas/
-│   ├── services/
-│   └── utils/
-├── requirements.txt
-└── README.md
+|-- app/
+|   |-- main.py
+|   |-- database.py
+|   |-- models/
+|   |-- routers/
+|   |-- schemas/
+|   |-- services/
+|   `-- utils/
+|-- requirements.txt
+`-- README.md
 ```
 
 ## Frontend Structure
 
 ```text
 frontend/
-├── src/
-│   ├── api/
-│   ├── components/
-│   ├── pages/
-│   └── styles/
-├── package.json
-├── tailwind.config.js
-├── tsconfig.json
-└── vite.config.ts
+|-- src/
+|   |-- api/
+|   |-- components/
+|   |-- pages/
+|   `-- styles/
+|-- package.json
+|-- tailwind.config.js
+|-- tsconfig.json
+`-- vite.config.ts
 ```
 
 ## API Endpoints
@@ -110,6 +150,15 @@ frontend/
 | POST | `/feedback` | Store or update SOC analyst feedback |
 | GET | `/dashboard` | Return dashboard summary metrics and alerts |
 | POST | `/evidence` | Generate and persist evidence for a telemetry payload |
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ahmadanshab7-maker/KAVACH.git
+cd KAVACH
+```
 
 ## How to Run Backend
 
@@ -133,6 +182,12 @@ Swagger docs:
 
 ```text
 http://127.0.0.1:8000/docs
+```
+
+Optional demo seed:
+
+```bash
+curl -X POST http://127.0.0.1:8000/seed
 ```
 
 ## How to Run Frontend
@@ -160,7 +215,11 @@ Screenshots can be added here for hackathon submission:
 - Trust Engine
 - Evidence generation
 
-## Future Enhancements
+## AI-Assisted Development Note
+
+This MVP was developed with AI-assisted coding support. Architecture decisions, implementation boundaries, and final review remain the responsibility of the project maintainer.
+
+## Future Roadmap
 
 - Authentication and role-based access control
 - Production database migrations
@@ -168,7 +227,8 @@ Screenshots can be added here for hackathon submission:
 - Audit export and reporting
 - Deployment configuration
 - Automated test suite
+- Additional frontend integrations for explainability and feedback workflows
 
 ## License
 
-This project is prepared for hackathon submission. Add a formal license before production or public reuse.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
